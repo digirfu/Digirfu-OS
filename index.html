@@ -1,43 +1,53 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DIGIRFU OS</title>
+  <link rel="icon" href="/favicon.png" type="image/png">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script src="https://apis.google.com/js/api.js" async defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
     body {
-      font-family: 'Space+Grotesk', sans-serif;
+      font-family: 'Inter', 'Space Grotesk', sans-serif;
       background-color: #ffffff;
       color: #000000;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
+
     ::selection {
       background-color: #000000;
       color: #ffffff;
     }
+
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
+
     .no-scrollbar {
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
+
     .a4-preview {
       width: 210mm;
       min-height: 297mm;
       padding: 15mm;
       background: white;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
       margin: auto;
       border: 1px solid #E5E7EB;
       transform-origin: top center;
     }
+
     @media (max-width: 1024px) {
       .a4-preview {
         width: 100%;
@@ -45,19 +55,24 @@
         padding: 10mm;
       }
     }
+
     .grid-pattern {
       background-image: radial-gradient(#E5E7EB 0.8px, transparent 0.8px);
       background-size: 20px 20px;
       background-color: #ffffff;
     }
+
     .btn-shadow:active {
       transform: translateY(1px);
     }
-    input, select, textarea {
+
+    input,
+    select,
+    textarea {
       transition: all 0.2s ease-in-out;
     }
   </style>
-<script type="importmap">
+  <script type="importmap">
 {
   "imports": {
     "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
@@ -66,10 +81,12 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/index.css">
+  <link rel="stylesheet" href="/index.css">
 </head>
+
 <body>
   <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
 </body>
+
 </html>
